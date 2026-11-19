@@ -1,0 +1,380 @@
+# Base de interacoes - Assassinato no Expresso do Oriente
+# Campos: personagem1 personagem2 sinal ambiente
+# Sinais: + positiva; - negativa; 0 neutra
+# Metadados de rastreabilidade ficam em comentarios iniciados por #.
+# O TXT usa espacos entre os quatro campos; por isso os IDs e ambientes nao devem conter espacos.
+
+# E001 | Parte I | Capitulo I | Pagina PDF 3 | Despedida cordial e conversa antes da partida do Taurus Express (conversa continuada em paginas posteriores).
+HerculePoirot TenenteDubosc + PlataformaAleppo
+
+# E002 | Parte I | Capitulo I | Pagina PDF 5 | Conversam no cafe da manha e o coronel senta-se com Mary.
+MaryDebenham CoronelArbuthnot + TaurusRestaurante
+
+# E003 | Parte I | Capitulo I | Pagina PDF 6 | Conversam durante o almoco e descobrem conhecidos em comum.
+MaryDebenham CoronelArbuthnot + TaurusRestaurante
+
+# E004 | Parte I | Capitulo I | Pagina PDF 6 | Arbuthnot acompanha Mary; trocam confidencias junto a paisagem.
+MaryDebenham CoronelArbuthnot + TaurusCorredor
+
+# E005 | Parte I | Capitulo I | Pagina PDF 7 | Poirot informa a causa da parada e responde a preocupacao de Mary com atraso.
+HerculePoirot MaryDebenham 0 TaurusCorredor
+
+# E006 | Parte I | Capitulo I | Pagina PDF 7 | Conversa reservada interrompida pela inquietacao de Mary.
+MaryDebenham CoronelArbuthnot 0 PlataformaKonya
+
+# E007 | Parte I | Capitulo II | Pagina PDF 9 | Amigos se reencontram e conversam no restaurante.
+HerculePoirot MonsieurBouc + HotelTokatlian
+
+# E008 | Parte I | Capitulo II | Pagina PDF 10 | Amigos conversam sobre os dois americanos vistos no restaurante.
+HerculePoirot MonsieurBouc + HotelTokatlian
+
+# E009 | Parte I | Capitulo II | Pagina PDF 10 | Ratchett ordena que Hector pague a conta e o acompanha ao sair.
+SamuelRatchett HectorMacQueen 0 HotelTokatlian
+
+# E010 | Parte I | Capitulo II | Pagina PDF 11 | Bouc instrui o condutor sobre como acomodar Poirot no trem lotado.
+MonsieurBouc PierreMichel 0 PlataformaIstambul
+
+# E011 | Parte I | Capitulo II | Pagina PDF 12 | Os dois conversam ao receber Poirot no compartimento compartilhado.
+HerculePoirot HectorMacQueen + ExpressoCompartimento
+
+# E012 | Parte I | Capitulo III | Pagina PDF 14 | Conversam durante refeicao sobre passageiros e hipotese de um incidente.
+HerculePoirot MonsieurBouc + ExpressoRestaurante
+
+# E013 | Parte I | Capitulo III | Pagina PDF 16 | Hubbard conversa com a sueca sobre a filha e a viagem (conversa continuada em paginas posteriores).
+CarolineHubbard GretaOhlsson 0 ExpressoRestaurante
+
+# E014 | Parte I | Capitulo III | Pagina PDF 16 | Ratchett tenta contratar Poirot para protecao; Poirot recusa firmemente.
+HerculePoirot SamuelRatchett - ExpressoRestaurante
+
+# E015 | Parte I | Capitulo III | Pagina PDF 16 | Arbuthnot acompanha Mary ao deixar o restaurante.
+MaryDebenham CoronelArbuthnot + ExpressoRestaurante
+
+# E016 | Parte I | Capitulo III | Pagina PDF 16 | Ratchett fala ao secretario, que se retira do salao.
+SamuelRatchett HectorMacQueen 0 ExpressoRestaurante
+
+# E017 | Parte I | Capitulo IV | Pagina PDF 18 | Hubbard empresta revistas e oferece ajuda a sueca indisposta.
+CarolineHubbard GretaOhlsson + ExpressoCorredor
+
+# E018 | Parte I | Capitulo IV | Pagina PDF 18 | Conversam no corredor do vagao, demonstrando familiaridade.
+HectorMacQueen CoronelArbuthnot + ExpressoCorredor
+
+# E019 | Parte I | Capitulo IV | Pagina PDF 18 | MacQueen questiona Poirot sobre sua permanencia no trem.
+HerculePoirot HectorMacQueen 0 ExpressoCorredor
+
+# E020 | Parte I | Capitulo IV | Pagina PDF 18 | Bouc explica a mudanca de compartimento e ajuda Poirot.
+HerculePoirot MonsieurBouc + PlataformaBelgrado
+
+# E021 | Parte I | Capitulo IV | Pagina PDF 19 | Hubbard conversa com Poirot e manifesta aversao a Ratchett.
+HerculePoirot CarolineHubbard 0 ExpressoCorredor
+
+# E022 | Parte I | Capitulo V | Pagina PDF 21 | Hubbard reclama insistentemente a Michel de intruso em seu quarto.
+CarolineHubbard PierreMichel - ExpressoCompartimento
+
+# E023 | Parte I | Capitulo V | Pagina PDF 21 | Poirot pede agua e Michel explica o incidente da passageira e a nevasca.
+HerculePoirot PierreMichel 0 ExpressoCompartimento
+
+# E024 | Parte I | Capitulo V | Pagina PDF 22 | Coronel aborda Poirot e confunde ele com o diretor do trem
+HerculePoirot CoronelArbuthnot 0 ExpressoRestaurante
+
+# E025 | Parte I | Capitulo V | Pagina PDF 23 | Trocam observacoes sobre a reacao dos passageiros a nevasca.
+HerculePoirot MaryDebenham 0 ExpressoRestaurante
+
+# E026 | Parte I | Capitulo V | Pagina PDF 24 | Bouc comunica o assassinato a Poirot.
+HerculePoirot MonsieurBouc 0 ExpressoCompartimento
+
+# E027 | Parte I | Capitulo V | Pagina PDF 24 | Medico explica a Poirot suas conclusoes sobre a morte.
+HerculePoirot DoutorConstantine + ExpressoCompartimento
+
+# E028 | Parte I | Capitulo V | Pagina PDF 25 | Constantine contesta a hipotese do empregado sobre a forca do agressor.
+DoutorConstantine PierreMichel 0 ExpressoCompartimento
+
+# E029 | Parte I | Capitulo V | Pagina PDF 25 | Michel descreve como descobriu o corpo a pedido de Bouc.
+HerculePoirot PierreMichel + ExpressoCompartimento
+
+# E030 | Parte I | Capitulo V | Pagina PDF 26 | Bouc solicita a Poirot que ele investigue os caso do assassinado.
+HerculePoirot MonsieurBouc + ExpressoCompartimento
+
+# E031 | Parte I | Capitulo V | Pagina PDF 26 | Bouc ordena que Michel busque os documentos dos passageiros.
+MonsieurBouc PierreMichel 0 ExpressoCompartimento
+
+# E032 | Parte I | Capitulo VI | Pagina PDF 28 | Poirot pede que medico examine com ele o local da morte.
+HerculePoirot DoutorConstantine + ExpressoCompartimento
+
+# E033 | Parte I | Capitulo VI | Pagina PDF 28 | Poirot informa o crime e comeca o depoimento do secretario (conversa continuada em paginas posteriores).
+HerculePoirot HectorMacQueen 0 ExpressoCompartimento
+
+# E034 | Parte I | Capitulo VI | Pagina PDF 28 | Bouc oferece assento e acolhe o secretario para o depoimento.
+MonsieurBouc HectorMacQueen + ExpressoCompartimento
+
+# E035 | Parte I | Capitulo VI | Pagina PDF 28 | Bouc instrui Michel sobre chamadas e documentos da investigacao.
+MonsieurBouc PierreMichel 0 ExpressoCompartimento
+
+# E036 | Parte I | Capitulo VI | Pagina PDF 32 | Apos a entrevista, discutem o relato de MacQueen.
+HerculePoirot MonsieurBouc 0 ExpressoCompartimento
+
+# E037 | Parte I | Capitulo VII | Pagina PDF 33 | Investigam juntos corpo, ferimentos e objetos encontrados (conversa continuada em paginas posteriores).
+HerculePoirot DoutorConstantine + ExpressoCompartimentoRatchett
+
+# E038 | Parte I | Capitulo VII | Pagina PDF 36 | Poirot solicita chapeleiras para um experimento pericial.
+HerculePoirot PierreMichel 0 ExpressoCompartimentoRatchett
+
+# E039 | Parte I | Capitulo VIII | Pagina PDF 39 | Poirot explica a identidade de Ratchett e o caso Armstrong.
+HerculePoirot MonsieurBouc + ExpressoCompartimento
+
+# E040 | Parte I | Capitulo VIII | Pagina PDF 40 | Trio discute horario da morte e pistas da investigacao.
+HerculePoirot DoutorConstantine 0 ExpressoCompartimento
+
+# E041 | Parte I | Capitulo VIII | Pagina PDF 40 | Bouc acolhe o pedido de Constantine para acompanharem Poirot no restaurante.
+MonsieurBouc DoutorConstantine + ExpressoCompartimento
+
+# E042 | Parte II | Capitulo I | Pagina PDF 41 | Poirot entrevista o condutor sobre a noite do crime (conversa continuada em paginas posteriores).
+HerculePoirot PierreMichel 0 ExpressoRestaurante
+
+# E043 | Parte II | Capitulo I | Pagina PDF 41 | Bouc acompanha e faz perguntas ao condutor.
+MonsieurBouc PierreMichel 0 ExpressoRestaurante
+
+# E044 | Parte II | Capitulo I | Pagina PDF 44 | Discutem informacoes trazidas pelo condutor.
+HerculePoirot MonsieurBouc + ExpressoRestaurante
+
+# E045 | Parte II | Capitulo II | Pagina PDF 45 | Poirot realiza entrevista complementar ao secretario.
+HerculePoirot HectorMacQueen 0 ExpressoRestaurante
+
+# E046 | Parte II | Capitulo III | Pagina PDF 48 | Poirot toma o depoimento do criado de Ratchett (conversa continuada em paginas posteriores).
+HerculePoirot EdwardMasterman 0 ExpressoRestaurante
+
+# E047 | Parte II | Capitulo IV | Pagina PDF 52 | Poirot ouve a passageira americana sobre intruso e a noite do crime (conversa continuada em paginas posteriores).
+HerculePoirot CarolineHubbard 0 ExpressoRestaurante
+
+# E048 | Parte II | Capitulo IV | Pagina PDF 52 | Bouc participa da recepcao e conversa com Hubbard.
+MonsieurBouc CarolineHubbard 0 ExpressoRestaurante
+
+# E049 | Parte II | Capitulo V | Pagina PDF 57 | Poirot entrevista a missionaria sueca sobre viagem e rotina (conversa continuada em paginas posteriores).
+HerculePoirot GretaOhlsson 0 ExpressoRestaurante
+
+# E050 | Parte II | Capitulo V | Pagina PDF 59 | Investigadores avaliam as informacoes da sueca.
+HerculePoirot MonsieurBouc + ExpressoRestaurante
+
+# E051 | Parte II | Capitulo VI | Pagina PDF 61 | Bouc interroga Michel sobre um botao suspeito, insinuando possivel envolvimento no crime.
+MonsieurBouc PierreMichel - ExpressoRestaurante
+
+# E052 | Parte II | Capitulo VI | Pagina PDF 62 | Entrevista a princesa sobre ocupantes e o caso Armstrong (conversa continuada em paginas posteriores).
+HerculePoirot NataliaDragomiroff 0 ExpressoRestaurante
+
+# E053 | Parte II | Capitulo VI | Pagina PDF 64 | Trocam impressoes apos o depoimento da princesa.
+HerculePoirot MonsieurBouc 0 ExpressoRestaurante
+
+# E054 | Parte II | Capitulo VII | Pagina PDF 65 | Poirot pergunta ao conde sobre passaporte e viagem (conversa continuada em paginas posteriores).
+HerculePoirot CondeAndrenyi 0 ExpressoRestaurante
+
+# E055 | Parte II | Capitulo VII | Pagina PDF 67 | Poirot entrevista a condessa sobre horarios e conhecimentos.
+HerculePoirot HelenaAndrenyi 0 ExpressoRestaurante
+
+# E056 | Parte II | Capitulo VII | Pagina PDF 68 | Comentam depoimentos dos condes e reunem notas.
+HerculePoirot MonsieurBouc 0 ExpressoRestaurante
+
+# E057 | Parte II | Capitulo VIII | Pagina PDF 69 | Poirot interroga o coronel sobre horarios e relacoes no trem (conversa continuada em paginas posteriores).
+HerculePoirot CoronelArbuthnot 0 ExpressoRestaurante
+
+# E058 | Parte II | Capitulo VIII | Pagina PDF 73 | Investigadores comentam conclusoes tiradas da entrevista do coronel.
+HerculePoirot MonsieurBouc 0 ExpressoRestaurante
+
+# E059 | Parte II | Capitulo IX | Pagina PDF 74 | Poirot entrevista o americano e questiona sua ocupacao (conversa continuada em paginas posteriores).
+HerculePoirot CyrusHardman 0 ExpressoRestaurante
+
+# E060 | Parte II | Capitulo IX | Pagina PDF 77 | Investigadores discutem o resultado da entrevista de Hardman.
+HerculePoirot MonsieurBouc 0 ExpressoRestaurante
+
+# E061 | Parte II | Capitulo X | Pagina PDF 78 | Poirot entrevista o comerciante italiano sobre seus movimentos (conversa continuada em paginas posteriores).
+HerculePoirot AntonioFoscarelli 0 ExpressoRestaurante
+
+# E062 | Parte II | Capitulo X | Pagina PDF 80 | Poirot e Bouc comparam explicacoes do italiano.
+HerculePoirot MonsieurBouc 0 ExpressoRestaurante
+
+# E063 | Parte II | Capitulo XI | Pagina PDF 81 | Poirot entrevista Mary sobre sua viagem e atividades (conversa continuada em paginas posteriores).
+HerculePoirot MaryDebenham 0 ExpressoRestaurante
+
+# E064 | Parte II | Capitulo XII | Pagina PDF 85 | Poirot entrevista a dama de companhia alema (conversa continuada em paginas posteriores).
+HerculePoirot HildegardeSchmidt 0 ExpressoRestaurante
+
+# E065 | Parte II | Capitulo XIII | Pagina PDF 89 | Medico participa do confronto de hipoteses periciais.
+HerculePoirot DoutorConstantine + ExpressoRestaurante
+
+# E066 | Parte II | Capitulo XIII | Pagina PDF 89 | Comparam horarios, depoimentos e pistas para o crime (conversa continuada em paginas posteriores).
+HerculePoirot MonsieurBouc + ExpressoRestaurante
+
+# E067 | Parte II | Capitulo XIV | Pagina PDF 93 | Bouc ampara a passageira que desmaia apos encontrar  a faca.
+CarolineHubbard MonsieurBouc + ExpressoRestaurante
+
+# E068 | Parte II | Capitulo XIV | Pagina PDF 93 | Conferem se a arma e compativel com os ferimentos.
+HerculePoirot DoutorConstantine + ExpressoCompartimentoHubbard
+
+# E069 | Parte II | Capitulo XIV | Pagina PDF 93 | Michel descreve a descoberta do punhal.
+HerculePoirot PierreMichel 0 ExpressoCompartimentoHubbard
+
+# E070 | Parte II | Capitulo XIV | Pagina PDF 93 | Bouc passa com o funcionario em meio a aglomeracao nos compartimentos (conversa continuada em paginas posteriores).
+MonsieurBouc PierreMichel 0 ExpressoCorredor
+
+# E071 | Parte II | Capitulo XIV | Pagina PDF 94 | Conversam sobre a arma encontrada e possivel percurso do intruso.
+HerculePoirot MonsieurBouc + ExpressoCompartimentoHubbard
+
+# E072 | Parte II | Capitulo XIV | Pagina PDF 94 | Poirot promete mudanca de camarote apos o susto da passageira.
+HerculePoirot CarolineHubbard + ExpressoCompartimentoHubbard
+
+# E073 | Parte II | Capitulo XIV | Pagina PDF 95 | Poirot reconstitui com Hubbard a historia do trinco e da porta (conversa continuada em paginas posteriores).
+HerculePoirot CarolineHubbard 0 ExpressoNovoCompartimento
+
+# E074 | Parte II | Capitulo XV | Pagina PDF 98 | Hardman recebe Poirot e o grupo em seu camarote.
+CyrusHardman HerculePoirot + ExpressoCompartimento
+
+# E075 | Parte II | Capitulo XV | Pagina PDF 98 | Bouc explica a Hardman a revista das malas.
+CyrusHardman MonsieurBouc 0 ExpressoCompartimento
+
+# E076 | Parte II | Capitulo XV | Pagina PDF 99 | Coronel autoriza a revista e responde sobre limpadores de cachimbo.
+CoronelArbuthnot HerculePoirot + ExpressoCompartimento
+
+# E077 | Parte II | Capitulo XV | Pagina PDF 99 | Bouc explica a princesa a revista das malas; ela autoriza a revista.
+NataliaDragomiroff MonsieurBouc + ExpressoCompartimento
+
+# E078 | Parte II | Capitulo XV | Pagina PDF 99 | Poirot inspeciona bagagens da princesa e conversa com ela sobre o caso.
+HerculePoirot NataliaDragomiroff 0 ExpressoCompartimento
+
+# E079 | Parte II | Capitulo XV | Pagina PDF 101 | Poirot pede ao conde autorizacao para revistar as bagagens do casal.
+HerculePoirot CondeAndrenyi 0 ExpressoCompartimento
+
+# E080 | Parte II | Capitulo XV | Pagina PDF 101 | Conde consulta Helena e ela concorda com revista de bagagens.
+CondeAndrenyi HelenaAndrenyi + ExpressoCompartimento
+
+# E081 | Parte II | Capitulo XV | Pagina PDF 101 | Poirot pede que Greta visite e ajude a passageira americana.
+HerculePoirot GretaOhlsson + ExpressoCompartimento
+
+# E082 | Parte II | Capitulo XV | Pagina PDF 101 | Poirot solicita chaves para a revista de bagagens e os dois discutem (conversa continuada em paginas posteriores).
+HerculePoirot MaryDebenham - ExpressoCompartimento
+
+# E083 | Parte II | Capitulo XV | Pagina PDF 104 | Ao encontrar uniforme escondido, Poirot acalma a dama alema.
+HerculePoirot HildegardeSchmidt + ExpressoCompartimento
+
+# E084 | Parte II | Capitulo XV | Pagina PDF 105 | MacQueen concorda em abrir as bagagens aos investigadores.
+HectorMacQueen HerculePoirot + ExpressoCompartimento
+
+# E085 | Parte II | Capitulo XV | Pagina PDF 105 | Bouc comenta a busca de bagagens de MacQueen e sua reacao.
+HectorMacQueen MonsieurBouc 0 ExpressoCompartimento
+
+# E086 | Parte III | Capitulo I | Pagina PDF 107 | Doutor debate com Poirot os achados e contradicoes.
+HerculePoirot DoutorConstantine + ExpressoRestaurante
+
+# E087 | Parte III | Capitulo I | Pagina PDF 107 | Poirot e Bouc comparam testemunhos e planejam raciocinio final (conversa continuada em paginas posteriores).
+HerculePoirot MonsieurBouc + ExpressoRestaurante
+
+# E088 | Parte III | Capitulo I | Pagina PDF 107 | Bouc e Constantine conversam antes da chegada de Poirot ao restaurante.
+MonsieurBouc DoutorConstantine 0 ExpressoRestaurante
+
+# E089 | Parte III | Capitulo II | Pagina PDF 112 | Debatem lista de questoes e detalhes sem explicacao.
+HerculePoirot MonsieurBouc + ExpressoRestaurante
+
+# E090 | Parte III | Capitulo II | Pagina PDF 113 | Reexaminam evidencias e lacunas da investigacao.
+HerculePoirot DoutorConstantine + ExpressoRestaurante
+
+# E091 | Parte III | Capitulo III | Pagina PDF 115 | Medico troca teorias sobre os fatos com o investigador.
+HerculePoirot DoutorConstantine + ExpressoRestaurante
+
+# E092 | Parte III | Capitulo III | Pagina PDF 115 | Poirot discute detalhes das provas com Bouc.
+HerculePoirot MonsieurBouc + ExpressoRestaurante
+
+# E093 | Parte III | Capitulo IV | Pagina PDF 120 | Condessa contem a reacao do marido e pede para falar.
+CondeAndrenyi HelenaAndrenyi + ExpressoRestaurante
+
+# E094 | Parte III | Capitulo IV | Pagina PDF 120 | Sueca anima e ampara Hubbard durante a refeicao.
+GretaOhlsson CarolineHubbard + ExpressoRestaurante
+
+# E095 | Parte III | Capitulo IV | Pagina PDF 120 | Conde reage com irritacao a acusacao contra a esposa (conversa continuada em paginas posteriores).
+HerculePoirot CondeAndrenyi - ExpressoRestaurante
+
+# E096 | Parte III | Capitulo IV | Pagina PDF 120 | Poirot confronta condessa sobre identidade e passaporte adulterado (conversa continuada em paginas posteriores).
+HerculePoirot HelenaAndrenyi 0 ExpressoRestaurante
+
+# E097 | Parte III | Capitulo V | Pagina PDF 124 | Bouc e Poirot avaliam as revelacoes dos condes.
+HerculePoirot MonsieurBouc 0 ExpressoRestaurante
+
+# E098 | Parte III | Capitulo V | Pagina PDF 124 | Princesa revela ser dona do lenco bordado (conversa continuada em paginas posteriores).
+HerculePoirot NataliaDragomiroff 0 ExpressoRestaurante
+
+# E099 | Parte III | Capitulo V | Pagina PDF 124 | Bouc questiona a inicial bordada e recebe reprimenda da princesa.
+MonsieurBouc NataliaDragomiroff 0 ExpressoRestaurante
+
+# E100 | Parte III | Capitulo V | Pagina PDF 125 | Poirot pergunta ao medico se os ferimentos seriam compativeis.
+HerculePoirot DoutorConstantine 0 ExpressoRestaurante
+
+# E101 | Parte III | Capitulo V | Pagina PDF 125 | Discutem postura e possivel participacao da princesa.
+HerculePoirot MonsieurBouc 0 ExpressoRestaurante
+
+# E102 | Parte III | Capitulo VI | Pagina PDF 127 | Segunda entrevista: Poirot confronta coronel com limpador de cachimbo (conversa continuada em paginas posteriores).
+HerculePoirot CoronelArbuthnot - ExpressoRestaurante
+
+# E103 | Parte III | Capitulo VII | Pagina PDF 130 | Poirot confronta Mary sobre declaracao de nunca ter estado na America.
+HerculePoirot MaryDebenham - ExpressoRestaurante
+
+# E104 | Parte III | Capitulo VII | Pagina PDF 131 | Coronel consola Mary quando ela chora durante interrogatorio.
+CoronelArbuthnot MaryDebenham + ExpressoRestaurante
+
+# E105 | Parte III | Capitulo VII | Pagina PDF 131 | Coronel ameaca Poirot se voltar a importunar Mary.
+HerculePoirot CoronelArbuthnot - ExpressoRestaurante
+
+# E106 | Parte III | Capitulo VII | Pagina PDF 131 | Medico reage e discute a deducao com Poirot.
+HerculePoirot DoutorConstantine + ExpressoRestaurante
+
+# E107 | Parte III | Capitulo VII | Pagina PDF 131 | Bouc elogia deducao de Poirot apos entrevistas.
+HerculePoirot MonsieurBouc + ExpressoRestaurante
+
+# E108 | Parte III | Capitulo VIII | Pagina PDF 133 | Poirot confronta o italiano com emprego anterior na casa Armstrong.
+HerculePoirot AntonioFoscarelli - ExpressoRestaurante
+
+# E109 | Parte III | Capitulo VIII | Pagina PDF 133 | Poirot prepara novas entrevistas e discute com Bouc.
+HerculePoirot MonsieurBouc + ExpressoRestaurante
+
+# E110 | Parte III | Capitulo VIII | Pagina PDF 134 | Poirot chama Michel para buscar a sueca.
+HerculePoirot PierreMichel 0 ExpressoRestaurante
+
+# E111 | Parte III | Capitulo VIII | Pagina PDF 134 | Poirot acolhe o choro da enfermeira e confirma seu passado.
+HerculePoirot GretaOhlsson + ExpressoRestaurante
+
+# E112 | Parte III | Capitulo VIII | Pagina PDF 135 | Criado procura Poirot espontaneamente para corrigir depoimento.
+HerculePoirot EdwardMasterman 0 ExpressoRestaurante
+
+# E113 | Parte III | Capitulo VIII | Pagina PDF 135 | Hardman conversa com Poirot sobre revelacoes dos passageiros (conversa continuada em paginas posteriores).
+HerculePoirot CyrusHardman 0 ExpressoRestaurante
+
+# E114 | Parte III | Capitulo VIII | Pagina PDF 135 | Bouc reage ao comentario do detetive americano.
+MonsieurBouc CyrusHardman 0 ExpressoRestaurante
+
+# E115 | Parte III | Capitulo IX | Pagina PDF 137 | Hubbard consola Greta antes da revelacao.
+CarolineHubbard GretaOhlsson + ExpressoRestaurante
+
+# E116 | Parte III | Capitulo IX | Pagina PDF 137 | Poirot autoriza Michel a acompanhar as conclusoes.
+HerculePoirot PierreMichel 0 ExpressoRestaurante
+
+# E117 | Parte III | Capitulo IX | Pagina PDF 138 | Poirot responde perguntas da americana durante conclusoes (conversa continuada em paginas posteriores).
+HerculePoirot CarolineHubbard 0 ExpressoRestaurante
+
+# E118 | Parte III | Capitulo IX | Pagina PDF 138 | Hardman questiona Poirot sobre o relogio na primeira solucao.
+HerculePoirot CyrusHardman 0 ExpressoRestaurante
+
+# E119 | Parte III | Capitulo IX | Pagina PDF 138 | Bouc contesta explicacao inicial do crime.
+HerculePoirot MonsieurBouc 0 ExpressoRestaurante
+
+# E120 | Parte III | Capitulo IX | Pagina PDF 138 | A princesa questiona o detetive sobre o depoimento de sua dama
+HerculePoirot NataliaDragomiroff 0 ExpressoRestaurante
+
+# E121 | Parte III | Capitulo IX | Pagina PDF 138 | O doutor não aceita a explicação sobre o crime
+HerculePoirot DoutorConstantine 0 ExpressoRestaurante
+
+# E122 | Parte III | Capitulo IX | Pagina PDF 142 | Hubbard cita o coronel presente e ele responde sobre seu passado.
+CarolineHubbard CoronelArbuthnot 0 ExpressoRestaurante
+
+# E123 | Parte III | Capitulo IX | Pagina PDF 143 | Linda Arden pede que Poirot poupe os demais e considera as conclusoes.
+CarolineHubbard HerculePoirot + ExpressoRestaurante
+
+# E124 | Parte III | Capitulo IX | Pagina PDF 143 | Poirot pede decisao do diretor sobre qual versao apresentar.
+HerculePoirot MonsieurBouc + ExpressoRestaurante
+
+# E125 | Parte III | Capitulo IX | Pagina PDF 143 | Bouc consulta o medico e ambos concordam com a versao escolhida.
+MonsieurBouc DoutorConstantine + ExpressoRestaurante

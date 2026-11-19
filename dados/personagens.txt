@@ -1,0 +1,26 @@
+# Dicionario de personagens - Assassinato no Expresso do Oriente
+# Campos separados por ponto e virgula: id_personagem;nome_canonico
+# O identificador e a chave usada nos registros de interacao.
+
+AntonioFoscarelli;Antonio Foscarelli
+CarolineHubbard;Mrs. Caroline Hubbard / Linda Arden
+CondeAndrenyi;Conde Rodolfo Andrenyi
+CoronelArbuthnot;Coronel Arbuthnot
+CyrusHardman;Cyrus Hardman
+DoutorConstantine;Doutor Constantine
+EdwardMasterman;Edward Masterman
+FuncionarioTaurus;Funcionario do Taurus Express (nao nomeado)
+FuncionarioWagonLit;Empregado da Wagon Lit (nao nomeado)
+GeneralFrances;General frances (nao nomeado)
+GretaOhlsson;Greta Ohlsson
+HectorMacQueen;Hector Willard MacQueen
+HelenaAndrenyi;Condessa Helena Andrenyi / Helena Goldenberg
+HerculePoirot;Hercule Poirot
+HildegardeSchmidt;Hildegarde Schmidt
+MaryDebenham;Mary Debenham
+MonsieurBouc;Monsieur Bouc
+NataliaDragomiroff;Princesa Natalia Dragomiroff
+PierreMichel;Pierre Michel
+PorteiroTokatlian;Porteiro do Hotel Tokatlian (nao nomeado)
+SamuelRatchett;Samuel Edward Ratchett / Cassetti
+TenenteDubosc;Tenente Dubosc
