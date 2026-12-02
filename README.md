@@ -6,7 +6,7 @@
 - `dados/trechos_descartados.csv`: nove casos que ficaram fora do corpus principal.
 - `dados/interacoes.txt`: formato mínimo de interações solicitado no enunciado.
 - `dados/personagens.txt`: dicionário em texto.
-- `dados/diagnostico.csv`: resumo das validações.
+- `dados/diagnostico.csv`: resumo das validações da base.
 
 ## Estrutura
 
@@ -27,3 +27,9 @@ Todos foram padronizados para:
 - 4 personagens cadastrados sem ocorrência: FuncionarioTaurus, FuncionarioWagonLit, GeneralFrances, PorteiroTokatlian.
 - Sinais: 52 positivos, 9 negativos e 64 neutros.
 - IDs de interação únicos; nenhum campo vazio; nenhum ID de personagem inválido; nenhuma referência a personagem ausente; nenhum laço de personagem consigo mesmo; nenhuma linha integralmente duplicada.
+
+## Escopo metodológico
+A rede principal representa interações diretas registradas durante a narrativa. Fatos anteriores à viagem e explicações retrospectivas presentes em `trechos_descartados.csv` não foram incorporados como interações observadas. O notebook explica por que essa decisão limita a identificação dos responsáveis pelo crime e quais dados complementares seriam necessários para investigar essa hipótese.
+
+## Execução
+Mantenha a pasta `dados` no mesmo diretório do notebook. Instale, se necessário, `pandas`, `networkx`, `matplotlib` e `jupyter`. Abra o notebook e execute todas as células em sequência.
